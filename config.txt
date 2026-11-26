@@ -1,0 +1,9 @@
+BOT_TOKEN=your8726365369:AAHuQfRrlIrg1Jz_PifOdaukbjuWQHi0Ksw_ID=8777227942
+GITHUB_PROXY_URLS=https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/http.txt,https://raw.githubusercontent.com/TheSpeedX/PROXY-List/master/socks5.txt
+PROXY_TEST_URL=http://httpbin.org/ip
+PROXY_TIMEOUT=8
+PROXY_WORKERS=150
+MAX_ACCOUNTS=100
+ACCOUNTS_PER_LAUNCH=20
+EMAIL_DOMAIN=1secmail.com
+OTP_POLL_SECONDS=90
